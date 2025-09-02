@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation - Savory Delights</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo">
+                    <img src="images/logo.png.jpg" alt="Savory Delights Logo">
+                </a>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="menu.html" class="nav-link">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="gallery.html" class="nav-link">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="reservation.html" class="nav-link active">Reservation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Reservation Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Make a Reservation</h1>
+            <p>Secure your table for an unforgettable dining experience</p>
+        </div>
+    </section>
+
+    <!-- Reservation Form Section -->
+    <section class="reservation-form">
+        <div class="container">
+            <div class="form-container">
+                <form id="reservationForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Date *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Time *</label>
+                            <select id="time" name="time" required>
+                                <option value="">Select Time</option>
+                                <option value="17:00">5:00 PM</option>
+                                <option value="17:30">5:30 PM</option>
+                                <option value="18:00">6:00 PM</option>
+                                <option value="18:30">6:30 PM</option>
+                                <option value="19:00">7:00 PM</option>
+                                <option value="19:30">7:30 PM</option>
+                                <option value="20:00">8:00 PM</option>
+                                <option value="20:30">8:30 PM</option>
+                                <option value="21:00">9:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guests">Number of Guests *</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Select Guests</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6">6 People</option>
+                                <option value="7">7+ People (Please call)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="occasion">Special Occasion (Optional)</label>
+                            <select id="occasion" name="occasion">
+                                <option value="">None</option>
+                                <option value="birthday">Birthday</option>
+                                <option value="anniversary">Anniversary</option>
+                                <option value="engagement">Engagement</option>
+                                <option value="business">Business Dinner</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="requests">Special Requests (Optional)</label>
+                        <textarea id="requests" name="requests" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Reserve Now</button>
+                </form>
+                <div class="reservation-info">
+                    <h3>Reservation Details</h3>
+                    <p>For parties of 7 or more, please call us directly at <strong>(555) 123-4567</strong></p>
+                    <p>We hold reservations for 15 minutes past the reserved time.</p>
+                    <p>For cancellation, please notify us at least 2 hours in advance.</p>
+                    
+                    <div class="dining-info">
+                        <h4>Dining Hours</h4>
+                        <p>Monday - Thursday: 5pm - 10pm</p>
+                        <p>Friday - Saturday: 5pm - 11pm</p>
+                        <p>Sunday: 4pm - 9pm</p>
+                    </div>
+                    
+                    <div class="contact-info">
+                        <h4>Contact Information</h4>
+                        <p>123 Culinary Street, Foodville, FH 54321</p>
+                        <p>Phone: (555) 123-4567</p>
+                        <p>Email: reservations@savorydelights.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Private Events Section -->
+    <section class="private-events">
+        <div class="container">
+            <h2 class="section-title">Private Dining & Events</h2>
+            <div class="events-content">
+                <div class="events-text">
+                    <p>Savory Delights offers exclusive private dining experiences for special occasions, corporate events, and celebrations. Our private dining room can accommodate up to 20 guests for an intimate gathering.</p>
+                    <ul>
+                        <li>Customized menus tailored to your event</li>
+                        <li>Dedicated service staff</li>
+                        <li>Audio-visual equipment available</li>
+                        <li>Event planning assistance</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline">Contact Us for Events</a>
+                </div>
+                <div class="events-image">
+                    <img src="image/even 4jpg.jpg" alt="Private Dining Room">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="images/logo.png.jpg" alt="Savory Delights Logo" class="footer-logo">
+                    <p>Fine dining with a focus on local ingredients and traditional techniques with a modern twist.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Hours</h3>
+                    <p>Monday - Thursday: 5pm - 10pm</p>
+                    <p>Friday - Saturday: 5pm - 11pm</p>
+                    <p>Sunday: 4pm - 9pm</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>123 Culinary Street</p>
+                    <p>Foodville, FH 54321</p>
+                    <p>(555) 123-4567</p>
+                    <p>info@savorydelights.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Savory Delights. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

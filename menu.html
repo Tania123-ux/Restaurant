@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    title>Menu - Savory Delights</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo">
+                    <img src="images/logo.png.jpg" alt="Savory Delights Logo">
+                </a>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="menu.html" class="nav-link active">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="gallery.html" class="nav-link">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="reservation.html" class="nav-link">Reservation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menu Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our Menu</h1>
+            <p>Carefully crafted dishes made with the finest ingredients</p>
+        </div>
+    </section>
+
+    <!-- Menu Filter -->
+    <section class="menu-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="appetizers">Appetizers</button>
+                <button class="filter-btn" data-filter="mains">Main Courses</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+                <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Items -->
+    <section class="menu-items">
+        <div class="container">
+            <!-- Appetizers -->
+            <div class="menu-category" id="appetizers">
+                <h2 class="category-title">Appetizers</h2>
+                <div class="category-items">
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h3>Bruschetta Trio</h3>
+                            <p>Toasted bread with tomato & basil, mushroom & thyme, and olive tapenade</p>
+                        </div>
+                        <div class="item-price">$12</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h3>Seared Scallops</h3>
+                            <p>With cauliflower purée, crispy pancetta, and microgreens</p>
+                        </div>
+                        <div class="item-price">$16</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h3>Truffle Arancini</h3>
+                            <p>Crispy risotto balls with black truffle and melted fontina cheese</p>
+                        </div>
+                        <div class="item-price">$14</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Courses -->
+            <div class="menu-category" id="mains">
+                <h2 class="category-title">Main Courses</h2>
+                <div class="category-items">
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h3>Herb-Crusted Lamb Rack</h3>
+                            <p>With roasted garlic mashed potatoes, seasonal vegetables, and red wine reduction</p>
+                        </div>
+                        <div class="item-price">$32</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h3>Pan-Seared Salmon</h3>
+                            <p>With lemon butter sauce, asparagus, and roasted baby potatoes</p>
+                        </div>
+                        <div class="item-price">$26</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h3>Beef Wellington</h3>
+                            <p>Prime beef tenderloin wrapped in puff pastry with mushroom duxelles, served with red wine sauce</p>
+                        </div>
+                        <div class="item-price">$38</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-category" id="desserts">
+                <h2 class="category-title">Desserts</h2>
+                <div class="category-items">
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h3>Classic Tiramisu</h3>
+                            <p>Layers of coffee-soaked ladyfingers and mascarpone cream</p>
+                        </div>
+                        <div class="item-price">$10</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h3>Chocolate Fondant</h3>
+                            <p>Warm chocolate cake with a molten center, served with vanilla ice cream</p>
+                        </div>
+                        <div class="item-price">$12</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h3>Crème Brûlée</h3>
+                            <p>Vanilla bean custard with caramelized sugar crust</p>
+                        </div>
+                        <div class="item-price">$9</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks -->
+            <div class="menu-category" id="drinks">
+                <h2 class="category-title">Drinks</h2>
+                <div class="category-items">
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h3>Signature Cocktails</h3>
+                            <p>Ask your server about our seasonal cocktail selections</p>
+                        </div>
+                        <div class="item-price">$13</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h3>Wine Selection</h3>
+                            <p>Extensive list of red, white, and sparkling wines from around the world</p>
+                        </div>
+                        <div class="item-price">$10-22</div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-info">
+                            <h3>Craft Beers</h3>
+                            <p>Local and international selections</p>
+                        </div>
+                        <div class="item-price">$7</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="special-offers">
+        <div class="container">
+            <h2 class="section-title">Weekly Specials</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <h3>Wednesday Wine Night</h3>
+                    <p>50% off all bottles of wine every Wednesday evening</p>
+                </div>
+                <div class="offer-card">
+                    <h3>Weekend Brunch</h3>
+                    <p>Join us Saturday and Sunday 10am-2pm for our special brunch menu</p>
+                </div>
+                <div class="offer-card">
+                    <h3>Date Night Package</h3>
+                    <p>Three-course meal for two with a complimentary dessert (Friday & Saturday only)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="images/logo.png.jpg" alt="Savory Delights Logo" class="footer-logo">
+                    <p>Fine dining with a focus on local ingredients and traditional techniques with a modern twist.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Hours</h3>
+                    <p>Monday - Thursday: 5pm - 10pm</p>
+                    <p>Friday - Saturday: 5pm - 11pm</p>
+                    <p>Sunday: 4pm - 9pm</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>123 Culinary Street</p>
+                    <p>Foodville, FH 54321</p>
+                    <p>(555) 123-4567</p>
+                    <p>info@savorydelights.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Savory Delights. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
